@@ -1,165 +1,144 @@
-<!-- Avatar and Banner -->
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/portfolio/ibrahim-sayed-mobile.svg">
+  <img src="assets/portfolio/ibrahim-sayed.svg" alt="Ibrahim Sayed · Software Engineer in Essen, Germany" width="100%">
+</picture>
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Ibrahim+Sayed!;" />
-    <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=INagy80.INagy80" />
-</h1>
+I’m **Ibrahim Sayed**, a **software engineer** based in Essen, Germany. I build web and mobile applications, design the APIs behind them and keep them running in production.
 
-<br/>
+A lot of my work connects software to physical devices. I’ve built a system that lets one person control four café displays from a phone, and a navigation system that helps a robot explore unfamiliar rooms.
 
-<p align="center">🚀 Full-Stack Developer • Cloud & DevOps • Penetration Tester-in-Training • Robotics</p>
+[**Email me**](mailto:i.nagy80@yahoo.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ibrahim-sayed-85b624314/) &nbsp; · &nbsp; [Production](#production-projects) &nbsp; · &nbsp; [Personal projects](#academic-and-personal-projects) &nbsp; · &nbsp; [Tech stack](#tech-stack) &nbsp; · &nbsp; [GitHub stats](#github-stats)
+
+<br>
+
+## Production projects
 
 <p align="center">
-  <a href="#about-me">About Me</a> •
-  <a href="#tech-stack">Tech Stack</a> •
-  <a href="#projects">Projects</a> •
-  <a href="#certifications--education">Certifications & Education</a> •
-  <a href="#contact">Contact</a>
+  <a href="https://www.anoubis-cyber.com/?lang=en"><img width="410" src="assets/portfolio/cyber-anoubis.webp" alt="Cyber Anoubis"></a>
 </p>
 
----
+I own **[Cyber Anoubis](https://www.anoubis-cyber.com/?lang=en)**, a software company in Essen. I build our products, including **Scarab**, and work directly with clients on ordering systems, loyalty programmes and tools for field teams.
 
-## 📝 About Me
+| Project | What it does |
+| :--- | :--- |
+| [**Cyber Anoubis**](https://www.anoubis-cyber.com/?lang=en) | Clients book consultations, manage their services and track invoices in one portal. |
+| [**Scarab**](https://scarab.anoubis-cyber.com/digital-signage?lang=en) | Teams pair screens through the cloud and publish playlists that play offline. |
+| [**Stadtcafé Cordes**](https://www.cordes-cafe.de/) | Customers order cakes, request custom designs and track pickup times. |
+| [**Al-Midan**](https://al-midan.de/de) | Guests reserve tables, browse the menu and call a waiter from their phone. |
+| [**Caramella**](https://caramella-essen.de/de) | The café shares seasonal specials and offers digital loyalty cards. |
+| [**Orange**](https://orange-essen.de/de) | Staff update four juice bar displays from a phone and offer menus in three languages. |
+| [**Coal & Bean**](https://coalandbean.com/de) | Dynamic QR codes and NFC cards open the menu or loyalty club without reprinting. |
+| [**Glow**](https://glow-menu-production.up.railway.app/de) | Guests order at the table and split the bill by item. |
+| [**XAFÉ**](https://xafe-essen.de/) | Customers track their progress towards rewards at checkout. |
+| [**EMRX Sicherheit**](https://emrxsicherheit.com/) | Visitors request security services online and staff check in for shifts. |
+| [**Schmeuser**](https://schmeusersecurity.de/) | Patrol teams record checkpoint visits offline and sync reports when coverage returns. |
 
-* 🎓 Final-year **Software Engineering** student at the University of Duisburg-Essen
-* 💻 Full-Stack Developer building and operating **production systems for real clients**
-* ☁️ Practical experience with **cloud infrastructure, CI/CD, and containerized deployments**
-* 🤖 Built an autonomous **ROS2 navigation stack** for a mobile robot (SLAM, EKF, A*, Nav2)
-* 🔐 Cybersecurity enthusiast: Hack The Box, TCM Security training, CTF challenges
-* ♟️ Chess player, book lover, swimmer & horse riding enthusiast
+<br>
 
----
+## Academic and personal projects
 
-## 🛠️ Tech Stack
+<img src="assets/portfolio/workbench.svg" alt="A rover navigating around obstacles and a Flipper Zero reading a filament spool" width="100%">
+
+I worked on autonomous navigation and ride sharing at the **University of Duisburg-Essen**. My personal projects include computer vision and two NFC apps for Flipper Zero.
+
+| Project | How I built it |
+| :--- | :--- |
+| [**Husarion Panther**](https://github.com/INagy80/Husarion_Panther) | I used ROS 2 and Nav2 for autonomous exploration. When a target falls on an obstacle, my [A* planner](https://github.com/INagy80/Husarion_Panther/blob/main/exploration_node_Cl2.py#L596-L675) searches for a nearby free cell. |
+| [**SEP-Drive**](https://github.com/INagy80/SEP-Drive) | I led a team building a ride-sharing simulator in Spring Boot and Angular. Our [WebSocket service](https://github.com/INagy80/SEP-Drive/blob/main/frontend/Angular/src/app/services/websocket.service.ts#L53-L101) uses STOMP to deliver trip updates, chat and payment notifications. |
+| **UDECard+** | I extended [Alexander Hahn’s UDECard](https://github.com/hahnworks/UDECard) for Flipper Zero. My read-only app compares campus card balances and transaction counts between scans and flags inconsistent readings. |
+| **Bambu Lens** | I wrote a Flipper Zero app in C that reads Bambu Lab spool tags over NFC. It identifies the filament and lights the device’s LED in the spool’s colour. |
+| [**Webcam controller**](https://github.com/INagy80/Mario) | I used OpenCV and MediaPipe to steer with both wrists and jump with a head lift. A dead zone in the [Python control loop](https://github.com/INagy80/Mario/blob/main/custom_input_task.py#L13-L52) filters out small movements. |
+| **Mapping drone** | I’m prototyping an autonomous drone that uses 3D LiDAR and a depth camera to map unfamiliar spaces with ROS 2 and SLAM. |
+
+<br>
+
+## Tech stack
 
 ### Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+<img alt="Java, Python, C" src="assets/stack/openjdk-python-c.svg" width="228">
+<img alt="C++, TypeScript" src="assets/stack/cplusplus-typescript.svg" width="196">
+<img alt="JavaScript, SQL" src="assets/stack/javascript-sql.svg" width="196">
+<img alt="Kotlin, Swift" src="assets/stack/kotlin-swift.svg" width="176">
+<img alt="HTML5, CSS" src="assets/stack/html5-css.svg" width="168">
 
-### Frameworks & Frontend
+### Web and mobile
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=spring-boot&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![Vite](https://img.shields.io/badge/vite-646CFF?logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-38B2AC?logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-8511FA?logo=bootstrap&logoColor=white) ![Chakra UI](https://img.shields.io/badge/chakra-4ED1C5?logo=chakraui&logoColor=white)
+<img alt="Spring Boot, Angular" src="assets/stack/springboot-angular.svg" width="229">
+<img alt="React, Next.js" src="assets/stack/react-nextdotjs.svg" width="186">
+<img alt="Node.js, Express" src="assets/stack/nodedotjs-express.svg" width="202">
+<img alt="Flask, Android" src="assets/stack/flask-android.svg" width="183">
+<img alt="SwiftUI, Vite" src="assets/stack/swift-vite.svg" width="178">
+<img alt="Tailwind CSS" src="assets/stack/tailwindcss.svg" width="137">
 
-### Databases & Backend-as-a-Service
+### Data and messaging
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-000000?logo=websocket&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?logo=socket.io&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+<img alt="PostgreSQL, MongoDB" src="assets/stack/postgresql-mongodb.svg" width="240">
+<img alt="Redis, Supabase" src="assets/stack/redis-supabase.svg" width="194">
+<img alt="Kafka, WebSocket" src="assets/stack/apachekafka-websocket.svg" width="210">
+<img alt="Socket.IO, Stripe" src="assets/stack/socketdotio-stripe.svg" width="205">
 
-### Cloud, DevOps & Deployment
+### Cloud and delivery
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?logo=railway&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white)
+<img alt="AWS, Docker" src="assets/stack/aws-docker.svg" width="172">
+<img alt="Kubernetes" src="assets/stack/kubernetes.svg" width="124">
+<img alt="GitHub Actions" src="assets/stack/githubactions.svg" width="150">
+<img alt="Railway, Vercel" src="assets/stack/railway-vercel.svg" width="192">
+<img alt="Git, GitLab" src="assets/stack/git-gitlab.svg" width="159">
 
-### Monitoring, Testing & Automation
+### Testing and operations
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white) ![PostHog](https://img.shields.io/badge/PostHog-000000?logo=posthog&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Cypress](https://img.shields.io/badge/Cypress-17202C?logo=cypress&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?logo=k6&logoColor=white)
+<img alt="Playwright, Cypress" src="assets/stack/playwright-cypress.svg" width="227">
+<img alt="k6, Vitest" src="assets/stack/k6-vitest.svg" width="152">
+<img alt="Prometheus, Grafana" src="assets/stack/prometheus-grafana.svg" width="234">
+<img alt="n8n" src="assets/stack/n8n.svg" width="66">
 
-### Version Control
+### Robotics and hardware
 
-![GitHub](https://img.shields.io/badge/github-121011?logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-181717?logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-F05033?logo=git&logoColor=white)
-
-### Robotics & Embedded (ROS2)
-
-![ROS2](https://img.shields.io/badge/ROS2-22314E?logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-FCA121?logo=gazebo&logoColor=white) ![RViz](https://img.shields.io/badge/RViz-0A66C2?logo=ros&logoColor=white) ![Colcon](https://img.shields.io/badge/Colcon-2E8B57?logo=cmake&logoColor=white) ![URDF](https://img.shields.io/badge/URDF-FFB000?logo=xml&logoColor=white) ![TF2](https://img.shields.io/badge/TF2-0088CC?logo=ros&logoColor=white) ![SLAM Toolbox](https://img.shields.io/badge/SLAM%20Toolbox-1E88E5?logo=ros&logoColor=white) ![Nav2](https://img.shields.io/badge/Nav2-0B8043?logo=ros&logoColor=white) ![Path Planning](https://img.shields.io/badge/Path%20Planning-673AB7?logo=googlemaps&logoColor=white)
-
-### Security & Pentesting
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-B34A45?logo=burpsuite&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-6F2066?logo=metasploit&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-0478C7?logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-EE0000?logo=nmap&logoColor=white) ![Nessus](https://img.shields.io/badge/Nessus-D23539?logo=tenable&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kali-linux&logoColor=white) ![Ghidra](https://img.shields.io/badge/Ghidra-FC3E00?logo=ghidra&logoColor=white) ![OSINT](https://img.shields.io/badge/OSINT-6E5494?logo=torbrowser&logoColor=white) ![Bug Bounty](https://img.shields.io/badge/Bug%20Bounty-FF4500?logo=hackthebox&logoColor=white) ![Reverse Engineering](https://img.shields.io/badge/Reverse%20Engineering-000000?logo=ghidra&logoColor=white) ![Malware Analysis](https://img.shields.io/badge/Malware%20Analysis-212121?logo=virustotal&logoColor=white)
-
----
-
-## 💼 Projects
-
-### Freelance / Production
-
-| Project | Description | Tech Stack | Link |
-|---|---|---|---|
-| **Café Cordes** | Production ordering & operations platform for a local café — online ordering, custom cake requests, admin panel | Next.js, TypeScript, PostgreSQL, Stripe, AWS S3, Playwright | [cordes-cafe.de](https://www.cordes-cafe.de) |
-| **3D Anoubis** | Multilingual e-commerce & membership platform for 3D-printed products with AI-assisted live chat | Angular SSR, Spring Boot, PostgreSQL, Redis, Docker, n8n | [anoubis-store.com](https://www.anoubis-store.com/shop) |
-| **Cyber Anoubis** | Business platform for a cybersecurity company — customer dashboard, consultation booking, AI chat | Angular SSR, Spring Boot, Stripe, GitHub Actions, Prometheus/Grafana | [anoubis-cyber.com](https://www.anoubis-cyber.com) |
-| **EMRX Sicherheit** | Lead-generation website for a security services company with hardened contact form & local SEO | Angular SSR, Express, Zod, Railway | [emrxsicherheit.com](https://emrxsicherheit.com) |
-
-### Academic / Personal
-
-| Project | Description | Tech Stack | Link |
-|---|---|---|---|
-| **Autonomous Mobile Robot** | Bachelor project: full ROS2 navigation pipeline for a Husarion Panther UGV — SLAM, EKF, A*, frontier-based exploration, Nav2 | ROS2 Humble, Python, SLAM Toolbox, Nav2, Gazebo | *[Husarion_Panther](https://github.com/INagy80/Husarion_Panther)* |
-| **SEP-Drive** | Ride-sharing app (university project, team lead) — real-time simulation, payments, chat | Spring Boot, Angular, WebSocket, JWT, Docker, PostgreSQL | *[SEP-Drive](https://github.com/INagy80/SEP-Drive)* |
-| **Autonomous Security Research Drone** | Drone with 3D LiDAR + depth camera for SLAM-based area mapping, streamed to a cloud LLM for analysis — security research prototype | ROS2, Python, SLAM Toolbox, AWS, LLM APIs | *In development* |
-| **Mario CV Controller** | Modified a game engine to control character movement via webcam hand/head tracking | Python, OpenCV, MediaPipe | *[Mario](https://github.com/INagy80/Mario)* |
-
-> 🚧 More projects coming soon!<br>
-> 🔗 *Links to repos will be updated here.*
-
----
-
-## 🎓 Certifications & Education
-
-* 🎓 Final-year **B.Sc. Software Engineering**, University of Duisburg-Essen (expected 2027)
-* ☁️ AWS Cloud Practitioner, AWS DevOps Engineer, AWS Solutions Architect — *courses*
-* 🎯 Working towards **CompTIA A+** & **CCNA**
-
-##
-![practical_ethical_hacking_cert](Certificates/Practical%20Ethical%20hacking.png)
-![OSINT_cert](Certificates/OSINT.png)
-![IOT_cert](Certificates/IOT.png)
-![python2_cert](Certificates/Python201.png)
-![python1_cert](Certificates/Python101.png)
-![linux_cert](Certificates/linux101.png)
-
----
-
-## 🌱 What I'm Learning
-
-* **Kubernetes** orchestration & **Kafka**-based microservice communication at scale
-* Advanced **penetration testing** techniques & tools
-* **Cloud security** on AWS
-* **AI-assisted automation** (n8n workflows, LLM integration) in production systems
-
----
-
-### 📊 My GitHub Stats
+<img alt="ROS 2, Nav2" src="assets/stack/ros-nav2.svg" width="166">
+<img alt="SLAM Toolbox, Gazebo" src="assets/stack/slamtoolbox-gazebo.svg" width="239">
+<img alt="RViz, OpenCV" src="assets/stack/rviz-opencv.svg" width="176">
+<img alt="MediaPipe, NFC" src="assets/stack/mediapipe-nfc.svg" width="191">
+<img alt="Flipper Zero" src="assets/stack/flipperzero.svg" width="132">
 
 <br>
-<div align=center>
-  <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=INagy80&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=INagy80&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=INagy80&langs_count=12&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&count_private=true&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
 
-<br/><br/>
+<details>
+<summary><strong>More tools and frameworks</strong></summary>
 
-<hr/>
+- **Interface development** · Bootstrap, Chakra UI
+- **API development** · REST, JWT, Server-Sent Events, STOMP
+- **Robotics** · Colcon, URDF, TF2, sensor fusion, path planning
+- **Network and application testing** · Wireshark, Burp Suite, Nmap, Kali Linux, Ghidra
 
-<br/>
+</details>
 
-<br clear="both">
+<br>
 
-![snake gif](https://github.com/INagy80/INagy80/blob/main/assets/snake.svg)
+## GitHub stats
+
+<p align="center">
+  <a href="https://github.com/INagy80?tab=overview"><img src="https://raw.githubusercontent.com/INagy80/INagy80/output/assets/streak.svg" width="410" alt="Ibrahim Sayed’s total contributions and current and longest streaks"></a>
+  <a href="https://github.com/INagy80?tab=repositories"><img src="https://raw.githubusercontent.com/INagy80/INagy80/output/assets/overview.svg" width="410" alt="Ibrahim Sayed’s public repositories, stars, commits, pull requests and issues"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/INagy80?tab=repositories"><img src="https://raw.githubusercontent.com/INagy80/INagy80/output/assets/languages.svg" width="480" alt="Most used languages by code size in my public repositories, excluding forks"></a>
+</p>
+
+### Contribution calendar
+
+<a href="https://github.com/INagy80?tab=overview#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/INagy80/INagy80/output/assets/snake.svg" alt="A snake collects the active days on INagy80’s GitHub contribution calendar for the past year" width="100%"></a>
+
+<details>
+<summary><strong>How the snake finds its next meal</strong></summary>
+
+I use breadth-first search to find the nearest active day the snake can reach without crossing its body. Each square disappears as the snake reaches it. The bar grows by that day’s contribution count.
+
+A [GitHub Actions workflow](.github/workflows/activity.yml) reads my public calendar and refreshes the graphics daily. The calendar follows GitHub’s contribution visibility settings. The public commit count excludes private repositories. Language percentages reflect code size in my public repositories, excluding forks.
+
+</details>
 
 ---
 
-## 📫 Contact
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/ibrahim-sayed-85b624314/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/ebrahimnagy7/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="Instagram" />
-  </a>
-  <a href="mailto:i.nagy80@yahoo.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" />
-  </a>
-</div>
-
----
-
-<h3 align="center"> -> "Ethical hacking is not just a skill. It's a mindset." </h3>
-
----
-
-<br/>
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thank+you!+👋;+Thank+you;" />
-</h1>
-<br/>
+**Looking for a software engineer?** [Email me](mailto:i.nagy80@yahoo.com) or [connect on LinkedIn](https://www.linkedin.com/in/ibrahim-sayed-85b624314/). I’d love to hear what your team is building.

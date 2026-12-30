@@ -1,0 +1,64 @@
+name: Profile activity
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/scripts/activity*.mjs
+      - .github/workflows/activity.yml
+  pull_request:
+    paths:
+      - .github/scripts/activity*.mjs
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: node --test .github/scripts/activity.test.mjs
+
+  refresh:
+    if: github.repository == 'INagy80/INagy80' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: profile-activity-output
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Render public activity and repository statistics
+        run: node .github/scripts/activity-stats.mjs "$RUNNER_TEMP/charts"
+      - name: Check out the existing output branch
+        uses: actions/checkout@v6
+        with:
+          ref: output
+          path: generated
+      - name: Publish the four charts together
+        working-directory: generated
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          for name in snake streak overview languages; do
+            file="assets/$name.svg"
+            cp "$RUNNER_TEMP/charts/$name.svg" "$file"
+            git add -- "$file"
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile charts"
+          git push origin HEAD:output
