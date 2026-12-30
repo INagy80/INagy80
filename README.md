@@ -56,50 +56,27 @@ I worked on autonomous navigation and ride sharing at the **University of Duisbu
 
 ### Languages
 
-<img alt="Java, Python, C" src="assets/stack/openjdk-python-c.svg" width="228">
-<img alt="C++, TypeScript" src="assets/stack/cplusplus-typescript.svg" width="196">
-<img alt="JavaScript, SQL" src="assets/stack/javascript-sql.svg" width="196">
-<img alt="Kotlin, Swift" src="assets/stack/kotlin-swift.svg" width="176">
-<img alt="HTML5, CSS" src="assets/stack/html5-css.svg" width="168">
+<p><img alt="Java, Python, C" src="assets/stack/openjdk-python-c.svg" width="190"> <img alt="C++, TypeScript" src="assets/stack/cplusplus-typescript.svg" width="164"> <img alt="JavaScript, SQL" src="assets/stack/javascript-sql.svg" width="164"> <img alt="Kotlin, Swift" src="assets/stack/kotlin-swift.svg" width="147"> <img alt="HTML5, CSS" src="assets/stack/html5-css.svg" width="140"></p>
 
 ### Web and mobile
 
-<img alt="Spring Boot, Angular" src="assets/stack/springboot-angular.svg" width="229">
-<img alt="React, Next.js" src="assets/stack/react-nextdotjs.svg" width="186">
-<img alt="Node.js, Express" src="assets/stack/nodedotjs-express.svg" width="202">
-<img alt="Flask, Android" src="assets/stack/flask-android.svg" width="183">
-<img alt="SwiftUI, Vite" src="assets/stack/swift-vite.svg" width="178">
-<img alt="Tailwind CSS" src="assets/stack/tailwindcss.svg" width="137">
+<p><img alt="Spring Boot, Angular" src="assets/stack/springboot-angular.svg" width="213"> <img alt="React, Next.js" src="assets/stack/react-nextdotjs.svg" width="173"> <img alt="Node.js, Express" src="assets/stack/nodedotjs-express.svg" width="188"> <img alt="Flask, Android" src="assets/stack/flask-android.svg" width="170"> <img alt="SwiftUI, Vite" src="assets/stack/swift-vite.svg" width="166"> <img alt="Tailwind CSS" src="assets/stack/tailwindcss.svg" width="127"></p>
 
 ### Data and messaging
 
-<img alt="PostgreSQL, MongoDB" src="assets/stack/postgresql-mongodb.svg" width="240">
-<img alt="Redis, Supabase" src="assets/stack/redis-supabase.svg" width="194">
-<img alt="Kafka, WebSocket" src="assets/stack/apachekafka-websocket.svg" width="210">
-<img alt="Socket.IO, Stripe" src="assets/stack/socketdotio-stripe.svg" width="205">
+<p><img alt="PostgreSQL, MongoDB" src="assets/stack/postgresql-mongodb.svg" width="228"> <img alt="Redis, Supabase" src="assets/stack/redis-supabase.svg" width="184"> <img alt="Kafka, WebSocket" src="assets/stack/apachekafka-websocket.svg" width="199"> <img alt="Socket.IO, Stripe" src="assets/stack/socketdotio-stripe.svg" width="194"></p>
 
 ### Cloud and delivery
 
-<img alt="AWS, Docker" src="assets/stack/aws-docker.svg" width="172">
-<img alt="Kubernetes" src="assets/stack/kubernetes.svg" width="124">
-<img alt="GitHub Actions" src="assets/stack/githubactions.svg" width="150">
-<img alt="Railway, Vercel" src="assets/stack/railway-vercel.svg" width="192">
-<img alt="Git, GitLab" src="assets/stack/git-gitlab.svg" width="159">
+<p><img alt="AWS, Docker" src="assets/stack/aws-docker.svg" width="172"> <img alt="Kubernetes" src="assets/stack/kubernetes.svg" width="124"> <img alt="GitHub Actions" src="assets/stack/githubactions.svg" width="150"> <img alt="Railway, Vercel" src="assets/stack/railway-vercel.svg" width="192"> <img alt="Git, GitLab" src="assets/stack/git-gitlab.svg" width="159"></p>
 
 ### Testing and operations
 
-<img alt="Playwright, Cypress" src="assets/stack/playwright-cypress.svg" width="227">
-<img alt="k6, Vitest" src="assets/stack/k6-vitest.svg" width="152">
-<img alt="Prometheus, Grafana" src="assets/stack/prometheus-grafana.svg" width="234">
-<img alt="n8n" src="assets/stack/n8n.svg" width="66">
+<p><img alt="Playwright, Cypress" src="assets/stack/playwright-cypress.svg" width="227"> <img alt="k6, Vitest" src="assets/stack/k6-vitest.svg" width="152"> <img alt="Prometheus, Grafana" src="assets/stack/prometheus-grafana.svg" width="234"> <img alt="n8n" src="assets/stack/n8n.svg" width="66"></p>
 
 ### Robotics and hardware
 
-<img alt="ROS 2, Nav2" src="assets/stack/ros-nav2.svg" width="166">
-<img alt="SLAM Toolbox, Gazebo" src="assets/stack/slamtoolbox-gazebo.svg" width="239">
-<img alt="RViz, OpenCV" src="assets/stack/rviz-opencv.svg" width="176">
-<img alt="MediaPipe, NFC" src="assets/stack/mediapipe-nfc.svg" width="191">
-<img alt="Flipper Zero" src="assets/stack/flipperzero.svg" width="132">
+<p><img alt="ROS 2, Nav2" src="assets/stack/ros-nav2.svg" width="148"> <img alt="SLAM Toolbox, Gazebo" src="assets/stack/slamtoolbox-gazebo.svg" width="213"> <img alt="RViz, OpenCV" src="assets/stack/rviz-opencv.svg" width="157"> <img alt="MediaPipe, NFC" src="assets/stack/mediapipe-nfc.svg" width="170"> <img alt="Flipper Zero" src="assets/stack/flipperzero.svg" width="118"></p>
 
 <br>
 
@@ -129,15 +106,6 @@ I worked on autonomous navigation and ride sharing at the **University of Duisbu
 ### Contribution calendar
 
 <a href="https://github.com/INagy80?tab=overview#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/INagy80/INagy80/output/assets/snake.svg" alt="A snake collects the active days on INagy80’s GitHub contribution calendar for the past year" width="100%"></a>
-
-<details>
-<summary><strong>How the snake finds its next meal</strong></summary>
-
-I use breadth-first search to find the nearest active day the snake can reach without crossing its body. Each square disappears as the snake reaches it. The bar grows by that day’s contribution count.
-
-A [GitHub Actions workflow](.github/workflows/activity.yml) reads my public calendar and refreshes the graphics daily. The calendar follows GitHub’s contribution visibility settings. The public commit count excludes private repositories. Language percentages reflect code size in my public repositories, excluding forks.
-
-</details>
 
 ---
 
