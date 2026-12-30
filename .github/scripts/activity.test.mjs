@@ -1,7 +1,18 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { streaks, languagesCard } from './activity-stats.mjs';
+import { streaks, languagesCard, requestHeaders } from './activity-stats.mjs';
 import { calendar, draw, chase } from './activity.mjs';
+
+test('only REST requests to the GitHub API receive the job token',()=>{
+  const rest='https://api.github.com/users/INagy80';
+  assert.equal(requestHeaders(rest,'fixture').Authorization,'Bearer fixture');
+  assert.equal(requestHeaders(rest,undefined).Authorization,undefined);
+  for(const url of [
+    'https://github.com/users/INagy80/contributions',
+    'https://api.github.com.example.org/',
+    'http://api.github.com/'
+  ]) assert.equal(requestHeaders(url,'fixture').Authorization,undefined);
+});
 
 const start = Date.UTC(2025, 0, 5);
 const today = start + 367 * 86400000;

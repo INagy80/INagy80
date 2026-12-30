@@ -41,6 +41,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Render public activity and repository statistics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: node .github/scripts/activity-stats.mjs "$RUNNER_TEMP/charts"
       - name: Check out the existing output branch
         uses: actions/checkout@v6

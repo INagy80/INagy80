@@ -68,12 +68,21 @@ function languagesCard(bytes) {
     `<g transform="translate(24 56)"><g class="draw">${bar}</g></g>`+legend+
     text(24,120+Math.ceil(entries.length/2)*28,'By code size in my public repositories, excluding forks',13,muted));
 }
+// Hosted runners share the anonymous API quota. Use the job's built-in
+// token only at the API origin, never for the public calendar.
+export function requestHeaders(url,token) {
+  const headers = {'Accept-Language':'en','User-Agent':'INagy80-profile'};
+  if(token && new URL(url).origin==='https://api.github.com') {
+    headers.Authorization = 'Bearer '+token;
+  }
+  return headers;
+}
 async function refresh(out,fixtures) {
-  // Only public GitHub pages and REST endpoints. No profile token or private data.
   async function get(url,key) {
     if (fixtures) return readFileSync(join(fixtures,key),'utf8');
+    const headers = requestHeaders(url,process.env.GITHUB_TOKEN);
     for(let i=0;i<3;i++) {
-      const response = await fetch(url,{headers:{'Accept-Language':'en','User-Agent':'INagy80-profile'},signal:AbortSignal.timeout(20000)});
+      const response = await fetch(url,{headers,redirect:headers.Authorization?'error':'follow',signal:AbortSignal.timeout(20000)});
       if (response.ok) return response.text();
       if (response.status < 500 || i===2) throw Error(`GitHub returned ${response.status} for ${key}`);
       await new Promise(resolve=>setTimeout(resolve,1500));
